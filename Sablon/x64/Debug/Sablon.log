@@ -1,0 +1,15 @@
+﻿  main.cpp
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(97,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(98,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(151,70): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(347,174): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(353,115): warning C4305: 'argument': truncation from 'double' to 'T'
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(353,115): warning C4305:         with
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(353,115): warning C4305:         [
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(353,115): warning C4305:             T=float
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(353,115): warning C4305:         ]
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\main.cpp(356,87): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+  Util.cpp
+V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\Util.cpp(159,51): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+  Sablon.vcxproj -> V:\Fakultet\Cetvrta godina\Zimski\Racunarska grafika\Racunarska-Grafika-3D-2\x64\Debug\Sablon.exe
